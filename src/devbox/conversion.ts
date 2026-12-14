@@ -6,6 +6,7 @@ import {
 	AccessMode as ProtoAccessMode,
 	BlueprintSpec_OpSchema,
 	BlueprintSpecSchema,
+	DevBox_RuntimeState,
 	DevboxTemplateSpecSchema,
 	Image_Flag,
 	ListRequest_EphemeralFilter,
@@ -224,12 +225,23 @@ export function labelPredicate(
 	}
 }
 
+function runtimeState(state: DevBox_RuntimeState): DevboxInfo["state"] | undefined {
+	switch (state) {
+		case DevBox_RuntimeState.RUNNING:
+			return "running";
+		case DevBox_RuntimeState.STOPPED:
+			return "stopped";
+		default:
+			return undefined;
+	}
+}
+
 export function devboxInfo(devbox: ProtoDevbox, instanceId?: string, state?: DevboxInfo["state"]): DevboxInfo {
 	return {
 		id: devbox.id,
 		name: devbox.name,
 		labels: Object.fromEntries(devbox.labels.map(({ name, value }) => [name, value])),
-		state: state ?? (instanceId ? "running" : "unknown"),
+		state: state ?? runtimeState(devbox.runtimeState) ?? (instanceId ? "running" : "unknown"),
 		instanceId: instanceId || undefined,
 		image: devbox.imageRef,
 		imageName: devbox.resolvedImage?.name || undefined,

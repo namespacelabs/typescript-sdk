@@ -1,11 +1,12 @@
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import test from "node:test";
-import { create, type MessageInitShape } from "@bufbuild/protobuf";
+import { create, fromJson, type MessageInitShape } from "@bufbuild/protobuf";
 import {
 	CreateRequestSchema,
 	DevBoxSchema,
 	DevboxTemplateSchema,
+	ListResponseSchema,
 	PortSpec_Kind,
 } from "../src/proto/namespace/private/devbox/devbox_pb.js";
 import {
@@ -200,6 +201,37 @@ test("devbox info includes repository configuration", () => {
 		"github.com/example/frontend",
 		"github.com/example/backend",
 	]);
+});
+
+test("list reports the runtime state the server resolved, agreeing with get", async () => {
+	// The same List payload the devbox CLI's TestListShowsRuntimeState uses;
+	// older-server is how a server without runtime_state answers.
+	const listed = fromJson(ListResponseSchema, {
+		devboxes: [
+			{ id: "a", name: "running", runtime_state: "RUNTIME_STATE_RUNNING" },
+			{ id: "b", name: "stopped", runtime_state: "RUNTIME_STATE_STOPPED" },
+			{ id: "c", name: "older-server" },
+		],
+	});
+	const instances: Record<string, string> = { a: "instance-a" };
+	const { devboxes } = createResources({
+		list: async () => listed,
+		fetch: async ({ idOrName }: { idOrName: string }) => ({
+			devbox: listed.devboxes.find(({ id }) => id === idOrName),
+			instanceId: instances[idOrName] ?? "",
+		}),
+	} as never, {} as ConnectionManager);
+
+	const { items } = await devboxes.list();
+	assert.deepEqual(items.map(({ info }) => [info.name, info.state]), [
+		["running", "running"],
+		["stopped", "stopped"],
+		["older-server", "unknown"],
+	]);
+	for (const id of ["a", "b"]) {
+		const listedState = items.find((box) => box.id === id)?.info.state;
+		assert.equal((await devboxes.get(id)).info.state, listedState, id);
+	}
 });
 
 test("shape resolution rejects sizes unknown to this SDK version", () => {

@@ -84,10 +84,10 @@ export interface DevboxInfo {
 	/**
 	 * Runtime state as of the call that produced this snapshot.
 	 *
-	 * Calls that resolve runtime state (`get`, `refresh`, `start`, `stop`)
-	 * report `"running"` or `"stopped"`. `list` is intentionally cheap and does
-	 * not resolve runtime state, so listed devboxes report `"unknown"`; call
-	 * `refresh()` on a handle for an authoritative answer.
+	 * `get`, `refresh`, `start`, `stop`, and `list` report `"running"` or
+	 * `"stopped"`. `"unknown"` means the server couldn't tell: `list` reports it
+	 * for devboxes in a site it couldn't reach, and older servers report it for
+	 * every listed devbox. Call `refresh()` on such a handle to resolve it.
 	 */
 	state: "running" | "stopped" | "unknown";
 	instanceId?: string;
@@ -676,15 +676,13 @@ export interface DevboxResource {
 	/**
 	 * List devboxes, one page at a time.
 	 *
-	 * Listing is intentionally cheap: it does not resolve per-devbox runtime
-	 * state, so returned devboxes report `state: "unknown"` and no
-	 * `instanceId`. Call `refresh()` on a handle when the current state
-	 * matters.
+	 * Returned devboxes report `state: "running"` or `"stopped"`, and
+	 * `"unknown"` when the server couldn't resolve it (see `DevboxInfo.state`).
+	 * They carry no `instanceId`.
 	 */
 	list(options?: ListDevboxesOptions): Promise<Page<Devbox>>;
 	/**
-	 * Iterate all devboxes across pages. Same cheap-list semantics as
-	 * `list()`.
+	 * Iterate all devboxes across pages, with the same semantics as `list()`.
 	 */
 	iterate(options?: Omit<ListDevboxesOptions, "cursor">): AsyncIterableIterator<Devbox>;
 	/**
