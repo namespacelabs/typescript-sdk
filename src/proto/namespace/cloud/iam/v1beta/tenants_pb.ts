@@ -4,21 +4,23 @@
 
 import type { GenFile, GenMessage, GenService } from "@bufbuild/protobuf/codegenv2";
 import { fileDesc, messageDesc, serviceDesc } from "@bufbuild/protobuf/codegenv2";
-import type { EmptySchema, Timestamp } from "@bufbuild/protobuf/wkt";
-import { file_google_protobuf_empty, file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
+import type { Duration, EmptySchema, Timestamp } from "@bufbuild/protobuf/wkt";
+import { file_google_protobuf_duration, file_google_protobuf_empty, file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Label } from "../../../stdlib/labels_pb.js";
 import { file_proto_namespace_stdlib_labels } from "../../../stdlib/labels_pb.js";
 import type { Permission } from "./authz_pb.js";
 import { file_proto_namespace_cloud_iam_v1beta_authz } from "./authz_pb.js";
 import type { AccessPolicy, IssueTenantTokenRequestSchema, IssueTenantTokenResponseSchema, TenantTokenPolicy } from "./tokens_pb.js";
 import { file_proto_namespace_cloud_iam_v1beta_tokens } from "./tokens_pb.js";
+import type { TenantFeature } from "./features_pb.js";
+import { file_proto_namespace_cloud_iam_v1beta_features } from "./features_pb.js";
 import type { Message } from "@bufbuild/protobuf";
 
 /**
  * Describes the file proto/namespace/cloud/iam/v1beta/tenants.proto.
  */
 export const file_proto_namespace_cloud_iam_v1beta_tenants: GenFile = /*@__PURE__*/
-  fileDesc("Ci5wcm90by9uYW1lc3BhY2UvY2xvdWQvaWFtL3YxYmV0YS90ZW5hbnRzLnByb3RvEhpuYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YSLFAQoTQ3JlYXRlVGVuYW50UmVxdWVzdBIWCgpjcmVhdG9yX2lkGAEgASgJQgIYARIUCgx2aXNpYmxlX25hbWUYAiABKAkSOgoIcG9saWNpZXMYAyADKAsyKC5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRQb2xpY3kSGwoTZXh0ZXJuYWxfYWNjb3VudF9pZBgEIAEoCRInCgZsYWJlbHMYBSADKAsyFy5uYW1lc3BhY2Uuc3RkbGliLkxhYmVsIqMBChNVcGRhdGVUZW5hbnRSZXF1ZXN0EhEKCXRlbmFudF9pZBgBIAEoCRIUCgx2aXNpYmxlX25hbWUYAiABKAkSOgoIcG9saWNpZXMYAyADKAsyKC5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRQb2xpY3kSJwoGbGFiZWxzGAQgAygLMhcubmFtZXNwYWNlLnN0ZGxpYi5MYWJlbCJ4ChVVcGRhdGVQb2xpY2llc1JlcXVlc3QSEQoJdGVuYW50X2lkGAEgASgJEjoKCHBvbGljaWVzGAIgAygLMigubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50UG9saWN5EhAKCHJldmlzaW9uGAMgASgDItgBCiVFbnN1cmVUZW5hbnRGb3JFeHRlcm5hbEFjY291bnRSZXF1ZXN0EhQKDHZpc2libGVfbmFtZRgCIAEoCRI6Cghwb2xpY2llcxgDIAMoCzIoLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFBvbGljeRIbChNleHRlcm5hbF9hY2NvdW50X2lkGAEgASgJEicKBmxhYmVscxgEIAMoCzIXLm5hbWVzcGFjZS5zdGRsaWIuTGFiZWwSFwoPZW5yb2xsZWRfZ3JvdXBzGAUgAygJIhkKF0Rlc2NyaWJlUG9saWNpZXNSZXF1ZXN0ImgKGERlc2NyaWJlUG9saWNpZXNSZXNwb25zZRI6Cghwb2xpY2llcxgBIAMoCzIoLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFBvbGljeRIQCghyZXZpc2lvbhgCIAEoAyLTAQoMVGVuYW50UG9saWN5EgoKAmlkGAEgASgJEg4KBnBvbGljeRgCIAEoCRINCgV2YWx1ZRgDIAEoCRJUChFleHBpcmF0aW9uX3BvbGljeRgEIAEoCzI5Lm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFBvbGljeS5FeHBpcmF0aW9uUG9saWN5GkIKEEV4cGlyYXRpb25Qb2xpY3kSLgoKZXhwaXJlc19hdBgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAiRAoOVGVuYW50UmVzcG9uc2USMgoGdGVuYW50GAEgASgLMiIubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50IrgBCgZUZW5hbnQSCgoCaWQYASABKAkSFgoKY3JlYXRvcl9pZBgCIAEoCUICGAESGwoTZXh0ZXJuYWxfYWNjb3VudF9pZBgFIAEoCRIuCgpjcmVhdGVkX2F0GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIUCgx2aXNpYmxlX25hbWUYBCABKAkSJwoGbGFiZWxzGAYgAygLMhcubmFtZXNwYWNlLnN0ZGxpYi5MYWJlbCIkCg9UZW5hbnRSZWZlcmVuY2USEQoJdGVuYW50X2lkGAEgASgJImQKEkxpc3RUZW5hbnRzUmVxdWVzdBINCgVsaW1pdBgBIAEoBRIOCgZjdXJzb3IYAiABKAkSEgoKY3JlYXRvcl9pZBgDIAEoCRIbChNleHRlcm5hbF9hY2NvdW50X2lkGAQgASgJIloKE0xpc3RUZW5hbnRzUmVzcG9uc2USMwoHdGVuYW50cxgBIAMoCzIiLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudBIOCgZjdXJzb3IYAiABKAki9AEKI0lzc3VlVGVuYW50Q2xpZW50Q2VydGlmaWNhdGVSZXF1ZXN0EhEKCXRlbmFudF9pZBgBIAEoCRIQCghhY3Rvcl9pZBgCIAEoCRIVCg1kdXJhdGlvbl9zZWNzGAMgASgDEj8KCHBvbGljaWVzGAQgAygLMi0ubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50VG9rZW5Qb2xpY3kSOAoGYWNjZXNzGAYgASgLMigubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuQWNjZXNzUG9saWN5EhYKDnB1YmxpY19rZXlfcGVtGAUgASgJImUKJElzc3VlVGVuYW50Q2xpZW50Q2VydGlmaWNhdGVSZXNwb25zZRIeChZjbGllbnRfY2VydGlmaWNhdGVfcGVtGAEgASgJEhcKD3ByaXZhdGVfa2V5X3BlbRgCIAEoCUoECAMQBCJ+CidFeGNoYW5nZVRlbmFudFRva2VuRm9yQ2xpZW50Q2VydFJlcXVlc3QSFgoOcHVibGljX2tleV9wZW0YASABKAkSOwoLcGVybWlzc2lvbnMYAiADKAsyJi5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5QZXJtaXNzaW9uIkoKKEV4Y2hhbmdlVGVuYW50VG9rZW5Gb3JDbGllbnRDZXJ0UmVzcG9uc2USHgoWY2xpZW50X2NlcnRpZmljYXRlX3BlbRgBIAEoCSJpChhFbnN1cmVUZW5hbnRHcm91cFJlcXVlc3QSDAoEbmFtZRgBIAEoCRI/Cghwb2xpY2llcxgCIAMoCzItLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudEdyb3VwUG9saWN5IiMKE1RlbmFudEdyb3VwUmVzcG9uc2USDAoEbmFtZRgBIAEoCSIyChFUZW5hbnRHcm91cFBvbGljeRIOCgZwb2xpY3kYASABKAkSDQoFdmFsdWUYAiABKAkiGQoXTGlzdFRlbmFudEdyb3Vwc1JlcXVlc3QikwIKGExpc3RUZW5hbnRHcm91cHNSZXNwb25zZRJXCg10ZW5hbnRfZ3JvdXBzGAEgAygLMkAubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuTGlzdFRlbmFudEdyb3Vwc1Jlc3BvbnNlLlRlbmFudEdyb3VwGp0BCgtUZW5hbnRHcm91cBIMCgRuYW1lGAEgASgJEj8KCHBvbGljaWVzGAIgAygLMi0ubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50R3JvdXBQb2xpY3kSPwoIdmVyc2lvbnMYAyADKAsyLS5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRHcm91cFBvbGljeSIkChRUZW5hbnRHcm91cFJlZmVyZW5jZRIMCgRuYW1lGAEgASgJIsoBChtEZXNjcmliZVRlbmFudEdyb3VwUmVzcG9uc2USDAoEbmFtZRgBIAEoCRI/Cghwb2xpY2llcxgCIAMoCzItLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudEdyb3VwUG9saWN5EhsKE2Vucm9sbGVkX3RlbmFudF9pZHMYAyADKAkSPwoIdmVyc2lvbnMYBCADKAsyLS5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRHcm91cFBvbGljeTL3DgoNVGVuYW50U2VydmljZRJrCgxDcmVhdGVUZW5hbnQSLy5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5DcmVhdGVUZW5hbnRSZXF1ZXN0GioubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50UmVzcG9uc2USawoMVXBkYXRlVGVuYW50Ei8ubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVXBkYXRlVGVuYW50UmVxdWVzdBoqLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFJlc3BvbnNlEn0KEERlc2NyaWJlUG9saWNpZXMSMy5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5EZXNjcmliZVBvbGljaWVzUmVxdWVzdBo0Lm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkRlc2NyaWJlUG9saWNpZXNSZXNwb25zZRJbCg5VcGRhdGVQb2xpY2llcxIxLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlVwZGF0ZVBvbGljaWVzUmVxdWVzdBoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRKPAQoeRW5zdXJlVGVuYW50Rm9yRXh0ZXJuYWxBY2NvdW50EkEubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuRW5zdXJlVGVuYW50Rm9yRXh0ZXJuYWxBY2NvdW50UmVxdWVzdBoqLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFJlc3BvbnNlElMKDFJlbW92ZVRlbmFudBIrLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFJlZmVyZW5jZRoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRJuCgtMaXN0VGVuYW50cxIuLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkxpc3RUZW5hbnRzUmVxdWVzdBovLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkxpc3RUZW5hbnRzUmVzcG9uc2USfQoQSXNzdWVUZW5hbnRUb2tlbhIzLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLklzc3VlVGVuYW50VG9rZW5SZXF1ZXN0GjQubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuSXNzdWVUZW5hbnRUb2tlblJlc3BvbnNlEqEBChxJc3N1ZVRlbmFudENsaWVudENlcnRpZmljYXRlEj8ubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuSXNzdWVUZW5hbnRDbGllbnRDZXJ0aWZpY2F0ZVJlcXVlc3QaQC5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5Jc3N1ZVRlbmFudENsaWVudENlcnRpZmljYXRlUmVzcG9uc2USrQEKIEV4Y2hhbmdlVGVuYW50VG9rZW5Gb3JDbGllbnRDZXJ0EkMubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuRXhjaGFuZ2VUZW5hbnRUb2tlbkZvckNsaWVudENlcnRSZXF1ZXN0GkQubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuRXhjaGFuZ2VUZW5hbnRUb2tlbkZvckNsaWVudENlcnRSZXNwb25zZRJUCg1TdXNwZW5kVGVuYW50EisubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50UmVmZXJlbmNlGhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5ElMKDFJlc3VtZVRlbmFudBIrLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFJlZmVyZW5jZRoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRJ6ChFFbnN1cmVUZW5hbnRHcm91cBI0Lm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkVuc3VyZVRlbmFudEdyb3VwUmVxdWVzdBovLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudEdyb3VwUmVzcG9uc2USfQoQTGlzdFRlbmFudEdyb3VwcxIzLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkxpc3RUZW5hbnRHcm91cHNSZXF1ZXN0GjQubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuTGlzdFRlbmFudEdyb3Vwc1Jlc3BvbnNlEoABChNEZXNjcmliZVRlbmFudEdyb3VwEjAubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50R3JvdXBSZWZlcmVuY2UaNy5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5EZXNjcmliZVRlbmFudEdyb3VwUmVzcG9uc2USXQoRRGVsZXRlVGVuYW50R3JvdXASMC5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRHcm91cFJlZmVyZW5jZRoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eUJSWlBuYW1lc3BhY2VsYWJzLmRldi9pbnRlcm5hbC9wdWJsaWMvZ2VuL3Byb3RvL25hbWVzcGFjZS9jbG91ZC9pYW0vdjFiZXRhO2lhbXYxYmV0YWIGcHJvdG8z", [file_google_protobuf_empty, file_google_protobuf_timestamp, file_proto_namespace_stdlib_labels, file_proto_namespace_cloud_iam_v1beta_authz, file_proto_namespace_cloud_iam_v1beta_tokens]);
+  fileDesc("Ci5wcm90by9uYW1lc3BhY2UvY2xvdWQvaWFtL3YxYmV0YS90ZW5hbnRzLnByb3RvEhpuYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YSLFAQoTQ3JlYXRlVGVuYW50UmVxdWVzdBIWCgpjcmVhdG9yX2lkGAEgASgJQgIYARIUCgx2aXNpYmxlX25hbWUYAiABKAkSOgoIcG9saWNpZXMYAyADKAsyKC5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRQb2xpY3kSGwoTZXh0ZXJuYWxfYWNjb3VudF9pZBgEIAEoCRInCgZsYWJlbHMYBSADKAsyFy5uYW1lc3BhY2Uuc3RkbGliLkxhYmVsIqMBChNVcGRhdGVUZW5hbnRSZXF1ZXN0EhEKCXRlbmFudF9pZBgBIAEoCRIUCgx2aXNpYmxlX25hbWUYAiABKAkSOgoIcG9saWNpZXMYAyADKAsyKC5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRQb2xpY3kSJwoGbGFiZWxzGAQgAygLMhcubmFtZXNwYWNlLnN0ZGxpYi5MYWJlbCJ4ChVVcGRhdGVQb2xpY2llc1JlcXVlc3QSEQoJdGVuYW50X2lkGAEgASgJEjoKCHBvbGljaWVzGAIgAygLMigubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50UG9saWN5EhAKCHJldmlzaW9uGAMgASgDItgBCiVFbnN1cmVUZW5hbnRGb3JFeHRlcm5hbEFjY291bnRSZXF1ZXN0EhQKDHZpc2libGVfbmFtZRgCIAEoCRI6Cghwb2xpY2llcxgDIAMoCzIoLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFBvbGljeRIbChNleHRlcm5hbF9hY2NvdW50X2lkGAEgASgJEicKBmxhYmVscxgEIAMoCzIXLm5hbWVzcGFjZS5zdGRsaWIuTGFiZWwSFwoPZW5yb2xsZWRfZ3JvdXBzGAUgAygJIhkKF0Rlc2NyaWJlUG9saWNpZXNSZXF1ZXN0ImgKGERlc2NyaWJlUG9saWNpZXNSZXNwb25zZRI6Cghwb2xpY2llcxgBIAMoCzIoLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFBvbGljeRIQCghyZXZpc2lvbhgCIAEoAyKYAgoMVGVuYW50UG9saWN5EgoKAmlkGAEgASgJEg4KBnBvbGljeRgCIAEoCRINCgV2YWx1ZRgDIAEoCRJUChFleHBpcmF0aW9uX3BvbGljeRgEIAEoCzI5Lm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFBvbGljeS5FeHBpcmF0aW9uUG9saWN5EkMKEGVuYWJsZWRfZmVhdHVyZXMYBSADKA4yKS5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRGZWF0dXJlGkIKEEV4cGlyYXRpb25Qb2xpY3kSLgoKZXhwaXJlc19hdBgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAiRAoOVGVuYW50UmVzcG9uc2USMgoGdGVuYW50GAEgASgLMiIubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50IrgBCgZUZW5hbnQSCgoCaWQYASABKAkSFgoKY3JlYXRvcl9pZBgCIAEoCUICGAESGwoTZXh0ZXJuYWxfYWNjb3VudF9pZBgFIAEoCRIuCgpjcmVhdGVkX2F0GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIUCgx2aXNpYmxlX25hbWUYBCABKAkSJwoGbGFiZWxzGAYgAygLMhcubmFtZXNwYWNlLnN0ZGxpYi5MYWJlbCIkCg9UZW5hbnRSZWZlcmVuY2USEQoJdGVuYW50X2lkGAEgASgJImQKEkxpc3RUZW5hbnRzUmVxdWVzdBINCgVsaW1pdBgBIAEoBRIOCgZjdXJzb3IYAiABKAkSEgoKY3JlYXRvcl9pZBgDIAEoCRIbChNleHRlcm5hbF9hY2NvdW50X2lkGAQgASgJIloKE0xpc3RUZW5hbnRzUmVzcG9uc2USMwoHdGVuYW50cxgBIAMoCzIiLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudBIOCgZjdXJzb3IYAiABKAki9AEKI0lzc3VlVGVuYW50Q2xpZW50Q2VydGlmaWNhdGVSZXF1ZXN0EhEKCXRlbmFudF9pZBgBIAEoCRIQCghhY3Rvcl9pZBgCIAEoCRIVCg1kdXJhdGlvbl9zZWNzGAMgASgDEj8KCHBvbGljaWVzGAQgAygLMi0ubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50VG9rZW5Qb2xpY3kSOAoGYWNjZXNzGAYgASgLMigubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuQWNjZXNzUG9saWN5EhYKDnB1YmxpY19rZXlfcGVtGAUgASgJImUKJElzc3VlVGVuYW50Q2xpZW50Q2VydGlmaWNhdGVSZXNwb25zZRIeChZjbGllbnRfY2VydGlmaWNhdGVfcGVtGAEgASgJEhcKD3ByaXZhdGVfa2V5X3BlbRgCIAEoCUoECAMQBCJ+CidFeGNoYW5nZVRlbmFudFRva2VuRm9yQ2xpZW50Q2VydFJlcXVlc3QSFgoOcHVibGljX2tleV9wZW0YASABKAkSOwoLcGVybWlzc2lvbnMYAiADKAsyJi5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5QZXJtaXNzaW9uIkoKKEV4Y2hhbmdlVGVuYW50VG9rZW5Gb3JDbGllbnRDZXJ0UmVzcG9uc2USHgoWY2xpZW50X2NlcnRpZmljYXRlX3BlbRgBIAEoCSJpChhFbnN1cmVUZW5hbnRHcm91cFJlcXVlc3QSDAoEbmFtZRgBIAEoCRI/Cghwb2xpY2llcxgCIAMoCzItLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudEdyb3VwUG9saWN5IiMKE1RlbmFudEdyb3VwUmVzcG9uc2USDAoEbmFtZRgBIAEoCSJ3ChFUZW5hbnRHcm91cFBvbGljeRIOCgZwb2xpY3kYASABKAkSDQoFdmFsdWUYAiABKAkSQwoQZW5hYmxlZF9mZWF0dXJlcxgDIAMoDjIpLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudEZlYXR1cmUiGQoXTGlzdFRlbmFudEdyb3Vwc1JlcXVlc3QikwIKGExpc3RUZW5hbnRHcm91cHNSZXNwb25zZRJXCg10ZW5hbnRfZ3JvdXBzGAEgAygLMkAubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuTGlzdFRlbmFudEdyb3Vwc1Jlc3BvbnNlLlRlbmFudEdyb3VwGp0BCgtUZW5hbnRHcm91cBIMCgRuYW1lGAEgASgJEj8KCHBvbGljaWVzGAIgAygLMi0ubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50R3JvdXBQb2xpY3kSPwoIdmVyc2lvbnMYAyADKAsyLS5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRHcm91cFBvbGljeSIkChRUZW5hbnRHcm91cFJlZmVyZW5jZRIMCgRuYW1lGAEgASgJIsoBChtEZXNjcmliZVRlbmFudEdyb3VwUmVzcG9uc2USDAoEbmFtZRgBIAEoCRI/Cghwb2xpY2llcxgCIAMoCzItLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudEdyb3VwUG9saWN5EhsKE2Vucm9sbGVkX3RlbmFudF9pZHMYAyADKAkSPwoIdmVyc2lvbnMYBCADKAsyLS5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRHcm91cFBvbGljeSIfCh1MaXN0VHJ1c3RSZWxhdGlvbnNoaXBzUmVxdWVzdCKaAgoeTGlzdFRydXN0UmVsYXRpb25zaGlwc1Jlc3BvbnNlEl0KE3RydXN0X3JlbGF0aW9uc2hpcHMYASADKAsyQC5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5MaXN0VHJ1c3RSZWxhdGlvbnNoaXBzUmVzcG9uc2UuRW50cnkamAEKBUVudHJ5EgoKAmlkGAEgASgJEi4KCmNyZWF0ZWRfYXQYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEj8KBHNwZWMYAyABKAsyMS5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UcnVzdFJlbGF0aW9uc2hpcFNwZWMSEgoKZ2VuZXJhdGlvbhgEIAEoAyIuCiBEZXNjcmliZVRydXN0UmVsYXRpb25zaGlwUmVxdWVzdBIKCgJpZBgBIAEoCSK0AQohRGVzY3JpYmVUcnVzdFJlbGF0aW9uc2hpcFJlc3BvbnNlEhIKCmdlbmVyYXRpb24YASABKAMSCgoCaWQYAiABKAkSLgoKY3JlYXRlZF9hdBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASPwoEc3BlYxgEIAEoCzIxLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRydXN0UmVsYXRpb25zaGlwU3BlYyJhCh5DcmVhdGVUcnVzdFJlbGF0aW9uc2hpcFJlcXVlc3QSPwoEc3BlYxgBIAEoCzIxLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRydXN0UmVsYXRpb25zaGlwU3BlYyItCh9DcmVhdGVUcnVzdFJlbGF0aW9uc2hpcFJlc3BvbnNlEgoKAmlkGAEgASgJIoEBCh5VcGRhdGVUcnVzdFJlbGF0aW9uc2hpcFJlcXVlc3QSCgoCaWQYASABKAkSEgoKZ2VuZXJhdGlvbhgCIAEoAxI/CgRzcGVjGAMgASgLMjEubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVHJ1c3RSZWxhdGlvbnNoaXBTcGVjIkAKHkRlbGV0ZVRydXN0UmVsYXRpb25zaGlwUmVxdWVzdBIKCgJpZBgBIAEoCRISCgpnZW5lcmF0aW9uGAIgASgDIpwDChVUcnVzdFJlbGF0aW9uc2hpcFNwZWMSDgoGaXNzdWVyGAEgASgJEhUKDXN1YmplY3RfbWF0Y2gYAiABKAkSEAoIYXVkaWVuY2UYAyABKAkSQwoTZGVmYXVsdF9wZXJtaXNzaW9ucxgEIAMoCzImLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlBlcm1pc3Npb24SOQoWZGVmYXVsdF90b2tlbl9kdXJhdGlvbhgFIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbhI5ChZtYXhpbXVtX3Rva2VuX2R1cmF0aW9uGAYgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uEloKDWNsYWltX21hdGNoZXMYByADKAsyQy5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UcnVzdFJlbGF0aW9uc2hpcFNwZWMuQ2xhaW1NYXRjaGVzRW50cnkaMwoRQ2xhaW1NYXRjaGVzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ATKXFAoNVGVuYW50U2VydmljZRJrCgxDcmVhdGVUZW5hbnQSLy5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5DcmVhdGVUZW5hbnRSZXF1ZXN0GioubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50UmVzcG9uc2USawoMVXBkYXRlVGVuYW50Ei8ubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVXBkYXRlVGVuYW50UmVxdWVzdBoqLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFJlc3BvbnNlEn0KEERlc2NyaWJlUG9saWNpZXMSMy5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5EZXNjcmliZVBvbGljaWVzUmVxdWVzdBo0Lm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkRlc2NyaWJlUG9saWNpZXNSZXNwb25zZRJbCg5VcGRhdGVQb2xpY2llcxIxLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlVwZGF0ZVBvbGljaWVzUmVxdWVzdBoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRKPAQoeRW5zdXJlVGVuYW50Rm9yRXh0ZXJuYWxBY2NvdW50EkEubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuRW5zdXJlVGVuYW50Rm9yRXh0ZXJuYWxBY2NvdW50UmVxdWVzdBoqLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFJlc3BvbnNlElMKDFJlbW92ZVRlbmFudBIrLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFJlZmVyZW5jZRoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRJuCgtMaXN0VGVuYW50cxIuLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkxpc3RUZW5hbnRzUmVxdWVzdBovLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkxpc3RUZW5hbnRzUmVzcG9uc2USfQoQSXNzdWVUZW5hbnRUb2tlbhIzLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLklzc3VlVGVuYW50VG9rZW5SZXF1ZXN0GjQubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuSXNzdWVUZW5hbnRUb2tlblJlc3BvbnNlEqEBChxJc3N1ZVRlbmFudENsaWVudENlcnRpZmljYXRlEj8ubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuSXNzdWVUZW5hbnRDbGllbnRDZXJ0aWZpY2F0ZVJlcXVlc3QaQC5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5Jc3N1ZVRlbmFudENsaWVudENlcnRpZmljYXRlUmVzcG9uc2USrQEKIEV4Y2hhbmdlVGVuYW50VG9rZW5Gb3JDbGllbnRDZXJ0EkMubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuRXhjaGFuZ2VUZW5hbnRUb2tlbkZvckNsaWVudENlcnRSZXF1ZXN0GkQubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuRXhjaGFuZ2VUZW5hbnRUb2tlbkZvckNsaWVudENlcnRSZXNwb25zZRJUCg1TdXNwZW5kVGVuYW50EisubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50UmVmZXJlbmNlGhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5ElMKDFJlc3VtZVRlbmFudBIrLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudFJlZmVyZW5jZRoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRJ6ChFFbnN1cmVUZW5hbnRHcm91cBI0Lm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkVuc3VyZVRlbmFudEdyb3VwUmVxdWVzdBovLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlRlbmFudEdyb3VwUmVzcG9uc2USfQoQTGlzdFRlbmFudEdyb3VwcxIzLm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkxpc3RUZW5hbnRHcm91cHNSZXF1ZXN0GjQubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuTGlzdFRlbmFudEdyb3Vwc1Jlc3BvbnNlEoABChNEZXNjcmliZVRlbmFudEdyb3VwEjAubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuVGVuYW50R3JvdXBSZWZlcmVuY2UaNy5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5EZXNjcmliZVRlbmFudEdyb3VwUmVzcG9uc2USXQoRRGVsZXRlVGVuYW50R3JvdXASMC5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5UZW5hbnRHcm91cFJlZmVyZW5jZRoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRKPAQoWTGlzdFRydXN0UmVsYXRpb25zaGlwcxI5Lm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkxpc3RUcnVzdFJlbGF0aW9uc2hpcHNSZXF1ZXN0GjoubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuTGlzdFRydXN0UmVsYXRpb25zaGlwc1Jlc3BvbnNlEpgBChlEZXNjcmliZVRydXN0UmVsYXRpb25zaGlwEjwubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuRGVzY3JpYmVUcnVzdFJlbGF0aW9uc2hpcFJlcXVlc3QaPS5uYW1lc3BhY2UuY2xvdWQuaWFtLnYxYmV0YS5EZXNjcmliZVRydXN0UmVsYXRpb25zaGlwUmVzcG9uc2USkgEKF0NyZWF0ZVRydXN0UmVsYXRpb25zaGlwEjoubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuQ3JlYXRlVHJ1c3RSZWxhdGlvbnNoaXBSZXF1ZXN0GjsubmFtZXNwYWNlLmNsb3VkLmlhbS52MWJldGEuQ3JlYXRlVHJ1c3RSZWxhdGlvbnNoaXBSZXNwb25zZRJtChdVcGRhdGVUcnVzdFJlbGF0aW9uc2hpcBI6Lm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLlVwZGF0ZVRydXN0UmVsYXRpb25zaGlwUmVxdWVzdBoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRJtChdEZWxldGVUcnVzdFJlbGF0aW9uc2hpcBI6Lm5hbWVzcGFjZS5jbG91ZC5pYW0udjFiZXRhLkRlbGV0ZVRydXN0UmVsYXRpb25zaGlwUmVxdWVzdBoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eUJSWlBuYW1lc3BhY2VsYWJzLmRldi9pbnRlcm5hbC9wdWJsaWMvZ2VuL3Byb3RvL25hbWVzcGFjZS9jbG91ZC9pYW0vdjFiZXRhO2lhbXYxYmV0YWIGcHJvdG8z", [file_google_protobuf_duration, file_google_protobuf_empty, file_google_protobuf_timestamp, file_proto_namespace_stdlib_labels, file_proto_namespace_cloud_iam_v1beta_authz, file_proto_namespace_cloud_iam_v1beta_tokens, file_proto_namespace_cloud_iam_v1beta_features]);
 
 /**
  * @generated from message namespace.cloud.iam.v1beta.CreateTenantRequest
@@ -290,6 +292,15 @@ export type TenantPolicy = Message<"namespace.cloud.iam.v1beta.TenantPolicy"> & 
    * @generated from field: namespace.cloud.iam.v1beta.TenantPolicy.ExpirationPolicy expiration_policy = 4;
    */
   expirationPolicy?: TenantPolicy_ExpirationPolicy;
+
+  /**
+   * Feature opt-ins combine with those of enrolled tenant groups. Use a
+   * separate policy entry without policy/value or expiration_policy. An empty
+   * entry clears this tenant's feature opt-ins without disabling group opt-ins.
+   *
+   * @generated from field: repeated namespace.cloud.iam.v1beta.TenantFeature enabled_features = 5;
+   */
+  enabledFeatures: TenantFeature[];
 };
 
 /**
@@ -705,6 +716,15 @@ export type TenantGroupPolicy = Message<"namespace.cloud.iam.v1beta.TenantGroupP
    * @generated from field: string value = 2;
    */
   value: string;
+
+  /**
+   * Feature opt-ins combine with those of each tenant and its other groups.
+   * Use a separate policy entry without policy/value. An empty entry clears
+   * this group's feature opt-ins.
+   *
+   * @generated from field: repeated namespace.cloud.iam.v1beta.TenantFeature enabled_features = 3;
+   */
+  enabledFeatures: TenantFeature[];
 };
 
 /**
@@ -840,6 +860,268 @@ export type DescribeTenantGroupResponse = Message<"namespace.cloud.iam.v1beta.De
  */
 export const DescribeTenantGroupResponseSchema: GenMessage<DescribeTenantGroupResponse> = /*@__PURE__*/
   messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 22);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.ListTrustRelationshipsRequest
+ */
+export type ListTrustRelationshipsRequest = Message<"namespace.cloud.iam.v1beta.ListTrustRelationshipsRequest"> & {
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.ListTrustRelationshipsRequest.
+ * Use `create(ListTrustRelationshipsRequestSchema)` to create a new message.
+ */
+export const ListTrustRelationshipsRequestSchema: GenMessage<ListTrustRelationshipsRequest> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 23);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.ListTrustRelationshipsResponse
+ */
+export type ListTrustRelationshipsResponse = Message<"namespace.cloud.iam.v1beta.ListTrustRelationshipsResponse"> & {
+  /**
+   * @generated from field: repeated namespace.cloud.iam.v1beta.ListTrustRelationshipsResponse.Entry trust_relationships = 1;
+   */
+  trustRelationships: ListTrustRelationshipsResponse_Entry[];
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.ListTrustRelationshipsResponse.
+ * Use `create(ListTrustRelationshipsResponseSchema)` to create a new message.
+ */
+export const ListTrustRelationshipsResponseSchema: GenMessage<ListTrustRelationshipsResponse> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 24);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.ListTrustRelationshipsResponse.Entry
+ */
+export type ListTrustRelationshipsResponse_Entry = Message<"namespace.cloud.iam.v1beta.ListTrustRelationshipsResponse.Entry"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * @generated from field: google.protobuf.Timestamp created_at = 2;
+   */
+  createdAt?: Timestamp;
+
+  /**
+   * @generated from field: namespace.cloud.iam.v1beta.TrustRelationshipSpec spec = 3;
+   */
+  spec?: TrustRelationshipSpec;
+
+  /**
+   * @generated from field: int64 generation = 4;
+   */
+  generation: bigint;
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.ListTrustRelationshipsResponse.Entry.
+ * Use `create(ListTrustRelationshipsResponse_EntrySchema)` to create a new message.
+ */
+export const ListTrustRelationshipsResponse_EntrySchema: GenMessage<ListTrustRelationshipsResponse_Entry> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 24, 0);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.DescribeTrustRelationshipRequest
+ */
+export type DescribeTrustRelationshipRequest = Message<"namespace.cloud.iam.v1beta.DescribeTrustRelationshipRequest"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.DescribeTrustRelationshipRequest.
+ * Use `create(DescribeTrustRelationshipRequestSchema)` to create a new message.
+ */
+export const DescribeTrustRelationshipRequestSchema: GenMessage<DescribeTrustRelationshipRequest> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 25);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.DescribeTrustRelationshipResponse
+ */
+export type DescribeTrustRelationshipResponse = Message<"namespace.cloud.iam.v1beta.DescribeTrustRelationshipResponse"> & {
+  /**
+   * @generated from field: int64 generation = 1;
+   */
+  generation: bigint;
+
+  /**
+   * @generated from field: string id = 2;
+   */
+  id: string;
+
+  /**
+   * @generated from field: google.protobuf.Timestamp created_at = 3;
+   */
+  createdAt?: Timestamp;
+
+  /**
+   * @generated from field: namespace.cloud.iam.v1beta.TrustRelationshipSpec spec = 4;
+   */
+  spec?: TrustRelationshipSpec;
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.DescribeTrustRelationshipResponse.
+ * Use `create(DescribeTrustRelationshipResponseSchema)` to create a new message.
+ */
+export const DescribeTrustRelationshipResponseSchema: GenMessage<DescribeTrustRelationshipResponse> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 26);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.CreateTrustRelationshipRequest
+ */
+export type CreateTrustRelationshipRequest = Message<"namespace.cloud.iam.v1beta.CreateTrustRelationshipRequest"> & {
+  /**
+   * @generated from field: namespace.cloud.iam.v1beta.TrustRelationshipSpec spec = 1;
+   */
+  spec?: TrustRelationshipSpec;
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.CreateTrustRelationshipRequest.
+ * Use `create(CreateTrustRelationshipRequestSchema)` to create a new message.
+ */
+export const CreateTrustRelationshipRequestSchema: GenMessage<CreateTrustRelationshipRequest> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 27);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.CreateTrustRelationshipResponse
+ */
+export type CreateTrustRelationshipResponse = Message<"namespace.cloud.iam.v1beta.CreateTrustRelationshipResponse"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.CreateTrustRelationshipResponse.
+ * Use `create(CreateTrustRelationshipResponseSchema)` to create a new message.
+ */
+export const CreateTrustRelationshipResponseSchema: GenMessage<CreateTrustRelationshipResponse> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 28);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.UpdateTrustRelationshipRequest
+ */
+export type UpdateTrustRelationshipRequest = Message<"namespace.cloud.iam.v1beta.UpdateTrustRelationshipRequest"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * Only update if generation matches. Obtain the current value from
+   * ListTrustRelationships or DescribeTrustRelationship.
+   *
+   * @generated from field: int64 generation = 2;
+   */
+  generation: bigint;
+
+  /**
+   * @generated from field: namespace.cloud.iam.v1beta.TrustRelationshipSpec spec = 3;
+   */
+  spec?: TrustRelationshipSpec;
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.UpdateTrustRelationshipRequest.
+ * Use `create(UpdateTrustRelationshipRequestSchema)` to create a new message.
+ */
+export const UpdateTrustRelationshipRequestSchema: GenMessage<UpdateTrustRelationshipRequest> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 29);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.DeleteTrustRelationshipRequest
+ */
+export type DeleteTrustRelationshipRequest = Message<"namespace.cloud.iam.v1beta.DeleteTrustRelationshipRequest"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * Only delete if generation matches. Obtain the current value from
+   * ListTrustRelationships or DescribeTrustRelationship.
+   *
+   * @generated from field: int64 generation = 2;
+   */
+  generation: bigint;
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.DeleteTrustRelationshipRequest.
+ * Use `create(DeleteTrustRelationshipRequestSchema)` to create a new message.
+ */
+export const DeleteTrustRelationshipRequestSchema: GenMessage<DeleteTrustRelationshipRequest> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 30);
+
+/**
+ * @generated from message namespace.cloud.iam.v1beta.TrustRelationshipSpec
+ */
+export type TrustRelationshipSpec = Message<"namespace.cloud.iam.v1beta.TrustRelationshipSpec"> & {
+  /**
+   * Exact OIDC issuer URL. Namespace discovers its public signing keys.
+   *
+   * @generated from field: string issuer = 1;
+   */
+  issuer: string;
+
+  /**
+   * Glob pattern for the token's subject claim.
+   *
+   * @generated from field: string subject_match = 2;
+   */
+  subjectMatch: string;
+
+  /**
+   * Defaults to https://federation.namespaceapis.com.
+   *
+   * @generated from field: string audience = 3;
+   */
+  audience: string;
+
+  /**
+   * Permissions granted to exchanged tokens. If empty, tenant defaults apply.
+   *
+   * @generated from field: repeated namespace.cloud.iam.v1beta.Permission default_permissions = 4;
+   */
+  defaultPermissions: Permission[];
+
+  /**
+   * Defaults to one hour, capped by maximum_token_duration.
+   *
+   * @generated from field: google.protobuf.Duration default_token_duration = 5;
+   */
+  defaultTokenDuration?: Duration;
+
+  /**
+   * Up to 24 hours.
+   *
+   * @generated from field: google.protobuf.Duration maximum_token_duration = 6;
+   */
+  maximumTokenDuration?: Duration;
+
+  /**
+   * Glob patterns for additional string claims. All must match.
+   * Does not support iss, sub, or aud.
+   *
+   * @generated from field: map<string, string> claim_matches = 7;
+   */
+  claimMatches: { [key: string]: string };
+};
+
+/**
+ * Describes the message namespace.cloud.iam.v1beta.TrustRelationshipSpec.
+ * Use `create(TrustRelationshipSpecSchema)` to create a new message.
+ */
+export const TrustRelationshipSpecSchema: GenMessage<TrustRelationshipSpec> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_iam_v1beta_tenants, 31);
 
 /**
  * TenantService allows the creation, and management of "tenants" in Namespace's
@@ -1211,6 +1493,71 @@ export const TenantService: GenService<{
   deleteTenantGroup: {
     methodKind: "unary";
     input: typeof TenantGroupReferenceSchema;
+    output: typeof EmptySchema;
+  },
+  /**
+   * Lists the tenant's OIDC trust relationships.
+   *
+   * @generated from rpc namespace.cloud.iam.v1beta.TenantService.ListTrustRelationships
+   */
+  listTrustRelationships: {
+    methodKind: "unary";
+    input: typeof ListTrustRelationshipsRequestSchema;
+    output: typeof ListTrustRelationshipsResponseSchema;
+  },
+  /**
+   * Retrieves an OIDC trust relationship from the tenant.
+   *
+   * ### Errors
+   * - If the relationship does not exist, a `NotFound` status is returned.
+   *
+   * @generated from rpc namespace.cloud.iam.v1beta.TenantService.DescribeTrustRelationship
+   */
+  describeTrustRelationship: {
+    methodKind: "unary";
+    input: typeof DescribeTrustRelationshipRequestSchema;
+    output: typeof DescribeTrustRelationshipResponseSchema;
+  },
+  /**
+   * Creates an OIDC trust relationship in the tenant.
+   *
+   * @generated from rpc namespace.cloud.iam.v1beta.TenantService.CreateTrustRelationship
+   */
+  createTrustRelationship: {
+    methodKind: "unary";
+    input: typeof CreateTrustRelationshipRequestSchema;
+    output: typeof CreateTrustRelationshipResponseSchema;
+  },
+  /**
+   * Replaces an OIDC trust relationship's configuration without changing its ID or creation time.
+   *
+   * ### Errors
+   * - If the relationship does not exist, a `NotFound` status is returned.
+   * - If the generation does not match, a `FailedPrecondition` status is
+   *   returned. The current generation can be retrieved from
+   *   ListTrustRelationships or DescribeTrustRelationship.
+   *
+   * @generated from rpc namespace.cloud.iam.v1beta.TenantService.UpdateTrustRelationship
+   */
+  updateTrustRelationship: {
+    methodKind: "unary";
+    input: typeof UpdateTrustRelationshipRequestSchema;
+    output: typeof EmptySchema;
+  },
+  /**
+   * Deletes an OIDC trust relationship from the tenant.
+   *
+   * ### Errors
+   * - If the relationship does not exist, a `NotFound` status is returned.
+   * - If the generation does not match, a `FailedPrecondition` status is
+   *   returned. The current generation can be retrieved from
+   *   ListTrustRelationships or DescribeTrustRelationship.
+   *
+   * @generated from rpc namespace.cloud.iam.v1beta.TenantService.DeleteTrustRelationship
+   */
+  deleteTrustRelationship: {
+    methodKind: "unary";
+    input: typeof DeleteTrustRelationshipRequestSchema;
     output: typeof EmptySchema;
   },
 }> = /*@__PURE__*/
