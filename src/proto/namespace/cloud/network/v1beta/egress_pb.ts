@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file proto/namespace/cloud/network/v1beta/egress.proto.
  */
 export const file_proto_namespace_cloud_network_v1beta_egress: GenFile = /*@__PURE__*/
-  fileDesc("CjFwcm90by9uYW1lc3BhY2UvY2xvdWQvbmV0d29yay92MWJldGEvZWdyZXNzLnByb3RvEh5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEiWQoZQ3JlYXRlRWdyZXNzUG9saWN5UmVxdWVzdBI8CgZwb2xpY3kYASABKAsyLC5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuRWdyZXNzUG9saWN5Ii4KGkNyZWF0ZUVncmVzc1BvbGljeVJlc3BvbnNlEhAKCHJldmlzaW9uGAEgASgDInEKGVVwZGF0ZUVncmVzc1BvbGljeVJlcXVlc3QSPAoGcG9saWN5GAEgASgLMiwubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkVncmVzc1BvbGljeRIWCg5tYXRjaF9yZXZpc2lvbhgCIAEoAyIuChpVcGRhdGVFZ3Jlc3NQb2xpY3lSZXNwb25zZRIQCghyZXZpc2lvbhgBIAEoAyIlChZHZXRFZ3Jlc3NQb2xpY3lSZXF1ZXN0EgsKA3RhZxgBIAEoCSJpChdHZXRFZ3Jlc3NQb2xpY3lSZXNwb25zZRI8CgZwb2xpY3kYASABKAsyLC5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuRWdyZXNzUG9saWN5EhAKCHJldmlzaW9uGAIgASgDIhsKGUxpc3RFZ3Jlc3NQb2xpY2llc1JlcXVlc3Qi4QEKGkxpc3RFZ3Jlc3NQb2xpY2llc1Jlc3BvbnNlEl4KCHBvbGljaWVzGAEgAygLMkwubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkxpc3RFZ3Jlc3NQb2xpY2llc1Jlc3BvbnNlLkVncmVzc1BvbGljeUVudHJ5GmMKEUVncmVzc1BvbGljeUVudHJ5EjwKBnBvbGljeRgBIAEoCzIsLm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3kSEAoIcmV2aXNpb24YAiABKAMicAoMRWdyZXNzUG9saWN5EgsKA3RhZxgBIAEoCRITCgtkZXNjcmlwdGlvbhgCIAEoCRI+CgRzcGVjGAMgASgLMjAubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkVncmVzc1BvbGljeVNwZWMisgoKEEVncmVzc1BvbGljeVNwZWMSQwoEbW9kZRgCIAEoDjI1Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLk1vZGUSHgoWZGVlcF9wYWNrZXRfaW5zcGVjdGlvbhgDIAEoCBJECgVydWxlcxgEIAMoCzI1Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLlJ1bGUSGwoTYWRkaXRpb25hbF9ydWxlc2V0cxgFIAMoCRIiChZhbGxvd2VkX2VncmVzc19kb21haW5zGAEgAygJQgIYARq/AwoEUnVsZRJICgJvcBgBIAEoDjI8Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLlJ1bGUuUnVsZU9wEkkKB21hdGNoZXIYAiABKAsyOC5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuRWdyZXNzUG9saWN5U3BlYy5NYXRjaGVyEkkKBWFsbG93GAMgASgLMjoubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkVncmVzc1BvbGljeVNwZWMuQWxsb3dPcHRzEkkKBXByb3h5GAQgASgLMjoubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkVncmVzc1BvbGljeVNwZWMuUHJveHlPcHRzEksKBmluamVjdBgFIAEoCzI7Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLkluamVjdE9wdHMiPwoGUnVsZU9wEhMKD1JVTEVfT1BfVU5LTk9XThAAEgkKBUFMTE9XEAESCQoFUFJPWFkQAhIKCgZJTkpFQ1QQAxogCgdNYXRjaGVyEhUKDW1hdGNoX2RvbWFpbnMYASADKAkaCwoJQWxsb3dPcHRzGh8KCVByb3h5T3B0cxISCgp2aWFfZG9tYWluGAEgASgJGs8DCgpJbmplY3RPcHRzEhMKC2hlYWRlcl9uYW1lGAEgASgJEhYKDmZyb21fc2VjcmV0X2lkGAIgASgJEg0KBXZhbHVlGAMgASgJEl8KDWZyb21fZW5kcG9pbnQYBCABKAsySC5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuRWdyZXNzUG9saWN5U3BlYy5JbmplY3RPcHRzLkZyb21FbmRwb2ludBJnChFyZXNvbHV0aW9uX3BvbGljeRgFIAEoDjJMLm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLkluamVjdE9wdHMuUmVzb2x1dGlvblBvbGljeRpKCgxGcm9tRW5kcG9pbnQSCwoDdXJsGAEgASgJEi0KB2hlYWRlcnMYAiADKAsyHC5uYW1lc3BhY2Uuc3RkbGliLkh0dHBIZWFkZXIibwoQUmVzb2x1dGlvblBvbGljeRIdChlSRVNPTFVUSU9OX1BPTElDWV9VTktOT1dOEAASGgoWUkVTT0xVVElPTl9QT0xJQ1lfT05DRRABEiAKHFJFU09MVVRJT05fUE9MSUNZX1dIRU5fU1RBTEUQAiJOCgRNb2RlEhAKDE1PREVfVU5LTk9XThAAEgwKCERJU0FCTEVEEAESDQoJQUxMT1dfQUxMEAISDAoIQURWSVNPUlkQAxIJCgVCTE9DSxAEMsQEChNFZ3Jlc3NQb2xpY3lTZXJ2aWNlEosBChJDcmVhdGVFZ3Jlc3NQb2xpY3kSOS5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuQ3JlYXRlRWdyZXNzUG9saWN5UmVxdWVzdBo6Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5DcmVhdGVFZ3Jlc3NQb2xpY3lSZXNwb25zZRKLAQoSVXBkYXRlRWdyZXNzUG9saWN5EjkubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLlVwZGF0ZUVncmVzc1BvbGljeVJlcXVlc3QaOi5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuVXBkYXRlRWdyZXNzUG9saWN5UmVzcG9uc2USggEKD0dldEVncmVzc1BvbGljeRI2Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5HZXRFZ3Jlc3NQb2xpY3lSZXF1ZXN0GjcubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkdldEVncmVzc1BvbGljeVJlc3BvbnNlEosBChJMaXN0RWdyZXNzUG9saWNpZXMSOS5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuTGlzdEVncmVzc1BvbGljaWVzUmVxdWVzdBo6Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5MaXN0RWdyZXNzUG9saWNpZXNSZXNwb25zZUJaWlhuYW1lc3BhY2VsYWJzLmRldi9pbnRlcm5hbC9wdWJsaWMvZ2VuL3Byb3RvL25hbWVzcGFjZS9jbG91ZC9uZXR3b3JrL3YxYmV0YTtuZXR3b3JrdjFiZXRhYgZwcm90bzM", [file_proto_namespace_stdlib_callback]);
+  fileDesc("CjFwcm90by9uYW1lc3BhY2UvY2xvdWQvbmV0d29yay92MWJldGEvZWdyZXNzLnByb3RvEh5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEiWQoZQ3JlYXRlRWdyZXNzUG9saWN5UmVxdWVzdBI8CgZwb2xpY3kYASABKAsyLC5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuRWdyZXNzUG9saWN5Ii4KGkNyZWF0ZUVncmVzc1BvbGljeVJlc3BvbnNlEhAKCHJldmlzaW9uGAEgASgDInEKGVVwZGF0ZUVncmVzc1BvbGljeVJlcXVlc3QSPAoGcG9saWN5GAEgASgLMiwubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkVncmVzc1BvbGljeRIWCg5tYXRjaF9yZXZpc2lvbhgCIAEoAyIuChpVcGRhdGVFZ3Jlc3NQb2xpY3lSZXNwb25zZRIQCghyZXZpc2lvbhgBIAEoAyIlChZHZXRFZ3Jlc3NQb2xpY3lSZXF1ZXN0EgsKA3RhZxgBIAEoCSJpChdHZXRFZ3Jlc3NQb2xpY3lSZXNwb25zZRI8CgZwb2xpY3kYASABKAsyLC5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuRWdyZXNzUG9saWN5EhAKCHJldmlzaW9uGAIgASgDIhsKGUxpc3RFZ3Jlc3NQb2xpY2llc1JlcXVlc3Qi4QEKGkxpc3RFZ3Jlc3NQb2xpY2llc1Jlc3BvbnNlEl4KCHBvbGljaWVzGAEgAygLMkwubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkxpc3RFZ3Jlc3NQb2xpY2llc1Jlc3BvbnNlLkVncmVzc1BvbGljeUVudHJ5GmMKEUVncmVzc1BvbGljeUVudHJ5EjwKBnBvbGljeRgBIAEoCzIsLm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3kSEAoIcmV2aXNpb24YAiABKAMiWAoZRGVsZXRlRWdyZXNzUG9saWN5UmVxdWVzdBILCgN0YWcYASABKAkSGwoObWF0Y2hfcmV2aXNpb24YAiABKANIAIgBAUIRCg9fbWF0Y2hfcmV2aXNpb24iHAoaRGVsZXRlRWdyZXNzUG9saWN5UmVzcG9uc2UicAoMRWdyZXNzUG9saWN5EgsKA3RhZxgBIAEoCRITCgtkZXNjcmlwdGlvbhgCIAEoCRI+CgRzcGVjGAMgASgLMjAubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkVncmVzc1BvbGljeVNwZWMisgoKEEVncmVzc1BvbGljeVNwZWMSQwoEbW9kZRgCIAEoDjI1Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLk1vZGUSHgoWZGVlcF9wYWNrZXRfaW5zcGVjdGlvbhgDIAEoCBJECgVydWxlcxgEIAMoCzI1Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLlJ1bGUSGwoTYWRkaXRpb25hbF9ydWxlc2V0cxgFIAMoCRIiChZhbGxvd2VkX2VncmVzc19kb21haW5zGAEgAygJQgIYARq/AwoEUnVsZRJICgJvcBgBIAEoDjI8Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLlJ1bGUuUnVsZU9wEkkKB21hdGNoZXIYAiABKAsyOC5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuRWdyZXNzUG9saWN5U3BlYy5NYXRjaGVyEkkKBWFsbG93GAMgASgLMjoubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkVncmVzc1BvbGljeVNwZWMuQWxsb3dPcHRzEkkKBXByb3h5GAQgASgLMjoubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkVncmVzc1BvbGljeVNwZWMuUHJveHlPcHRzEksKBmluamVjdBgFIAEoCzI7Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLkluamVjdE9wdHMiPwoGUnVsZU9wEhMKD1JVTEVfT1BfVU5LTk9XThAAEgkKBUFMTE9XEAESCQoFUFJPWFkQAhIKCgZJTkpFQ1QQAxogCgdNYXRjaGVyEhUKDW1hdGNoX2RvbWFpbnMYASADKAkaCwoJQWxsb3dPcHRzGh8KCVByb3h5T3B0cxISCgp2aWFfZG9tYWluGAEgASgJGs8DCgpJbmplY3RPcHRzEhMKC2hlYWRlcl9uYW1lGAEgASgJEhYKDmZyb21fc2VjcmV0X2lkGAIgASgJEg0KBXZhbHVlGAMgASgJEl8KDWZyb21fZW5kcG9pbnQYBCABKAsySC5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuRWdyZXNzUG9saWN5U3BlYy5JbmplY3RPcHRzLkZyb21FbmRwb2ludBJnChFyZXNvbHV0aW9uX3BvbGljeRgFIAEoDjJMLm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5FZ3Jlc3NQb2xpY3lTcGVjLkluamVjdE9wdHMuUmVzb2x1dGlvblBvbGljeRpKCgxGcm9tRW5kcG9pbnQSCwoDdXJsGAEgASgJEi0KB2hlYWRlcnMYAiADKAsyHC5uYW1lc3BhY2Uuc3RkbGliLkh0dHBIZWFkZXIibwoQUmVzb2x1dGlvblBvbGljeRIdChlSRVNPTFVUSU9OX1BPTElDWV9VTktOT1dOEAASGgoWUkVTT0xVVElPTl9QT0xJQ1lfT05DRRABEiAKHFJFU09MVVRJT05fUE9MSUNZX1dIRU5fU1RBTEUQAiJOCgRNb2RlEhAKDE1PREVfVU5LTk9XThAAEgwKCERJU0FCTEVEEAESDQoJQUxMT1dfQUxMEAISDAoIQURWSVNPUlkQAxIJCgVCTE9DSxAEMtIFChNFZ3Jlc3NQb2xpY3lTZXJ2aWNlEosBChJDcmVhdGVFZ3Jlc3NQb2xpY3kSOS5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuQ3JlYXRlRWdyZXNzUG9saWN5UmVxdWVzdBo6Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5DcmVhdGVFZ3Jlc3NQb2xpY3lSZXNwb25zZRKLAQoSVXBkYXRlRWdyZXNzUG9saWN5EjkubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLlVwZGF0ZUVncmVzc1BvbGljeVJlcXVlc3QaOi5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuVXBkYXRlRWdyZXNzUG9saWN5UmVzcG9uc2USggEKD0dldEVncmVzc1BvbGljeRI2Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5HZXRFZ3Jlc3NQb2xpY3lSZXF1ZXN0GjcubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkdldEVncmVzc1BvbGljeVJlc3BvbnNlEosBChJMaXN0RWdyZXNzUG9saWNpZXMSOS5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuTGlzdEVncmVzc1BvbGljaWVzUmVxdWVzdBo6Lm5hbWVzcGFjZS5jbG91ZC5uZXR3b3JrLnYxYmV0YS5MaXN0RWdyZXNzUG9saWNpZXNSZXNwb25zZRKLAQoSRGVsZXRlRWdyZXNzUG9saWN5EjkubmFtZXNwYWNlLmNsb3VkLm5ldHdvcmsudjFiZXRhLkRlbGV0ZUVncmVzc1BvbGljeVJlcXVlc3QaOi5uYW1lc3BhY2UuY2xvdWQubmV0d29yay52MWJldGEuRGVsZXRlRWdyZXNzUG9saWN5UmVzcG9uc2VCWlpYbmFtZXNwYWNlbGFicy5kZXYvaW50ZXJuYWwvcHVibGljL2dlbi9wcm90by9uYW1lc3BhY2UvY2xvdWQvbmV0d29yay92MWJldGE7bmV0d29ya3YxYmV0YWIGcHJvdG8z", [file_proto_namespace_stdlib_callback]);
 
 /**
  * @generated from message namespace.cloud.network.v1beta.CreateEgressPolicyRequest
@@ -190,6 +190,44 @@ export const ListEgressPoliciesResponse_EgressPolicyEntrySchema: GenMessage<List
   messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 7, 0);
 
 /**
+ * @generated from message namespace.cloud.network.v1beta.DeleteEgressPolicyRequest
+ */
+export type DeleteEgressPolicyRequest = Message<"namespace.cloud.network.v1beta.DeleteEgressPolicyRequest"> & {
+  /**
+   * @generated from field: string tag = 1;
+   */
+  tag: string;
+
+  /**
+   * If set, only delete if the policy revision matches. Obtain the current
+   * value from GetEgressPolicy.
+   *
+   * @generated from field: optional int64 match_revision = 2;
+   */
+  matchRevision?: bigint;
+};
+
+/**
+ * Describes the message namespace.cloud.network.v1beta.DeleteEgressPolicyRequest.
+ * Use `create(DeleteEgressPolicyRequestSchema)` to create a new message.
+ */
+export const DeleteEgressPolicyRequestSchema: GenMessage<DeleteEgressPolicyRequest> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 8);
+
+/**
+ * @generated from message namespace.cloud.network.v1beta.DeleteEgressPolicyResponse
+ */
+export type DeleteEgressPolicyResponse = Message<"namespace.cloud.network.v1beta.DeleteEgressPolicyResponse"> & {
+};
+
+/**
+ * Describes the message namespace.cloud.network.v1beta.DeleteEgressPolicyResponse.
+ * Use `create(DeleteEgressPolicyResponseSchema)` to create a new message.
+ */
+export const DeleteEgressPolicyResponseSchema: GenMessage<DeleteEgressPolicyResponse> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 9);
+
+/**
  * @generated from message namespace.cloud.network.v1beta.EgressPolicy
  */
 export type EgressPolicy = Message<"namespace.cloud.network.v1beta.EgressPolicy"> & {
@@ -216,7 +254,7 @@ export type EgressPolicy = Message<"namespace.cloud.network.v1beta.EgressPolicy"
  * Use `create(EgressPolicySchema)` to create a new message.
  */
 export const EgressPolicySchema: GenMessage<EgressPolicy> = /*@__PURE__*/
-  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 8);
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 10);
 
 /**
  * @generated from message namespace.cloud.network.v1beta.EgressPolicySpec
@@ -263,7 +301,7 @@ export type EgressPolicySpec = Message<"namespace.cloud.network.v1beta.EgressPol
  * Use `create(EgressPolicySpecSchema)` to create a new message.
  */
 export const EgressPolicySpecSchema: GenMessage<EgressPolicySpec> = /*@__PURE__*/
-  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 9);
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 11);
 
 /**
  * @generated from message namespace.cloud.network.v1beta.EgressPolicySpec.Rule
@@ -300,7 +338,7 @@ export type EgressPolicySpec_Rule = Message<"namespace.cloud.network.v1beta.Egre
  * Use `create(EgressPolicySpec_RuleSchema)` to create a new message.
  */
 export const EgressPolicySpec_RuleSchema: GenMessage<EgressPolicySpec_Rule> = /*@__PURE__*/
-  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 9, 0);
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 11, 0);
 
 /**
  * @generated from enum namespace.cloud.network.v1beta.EgressPolicySpec.Rule.RuleOp
@@ -331,7 +369,7 @@ export enum EgressPolicySpec_Rule_RuleOp {
  * Describes the enum namespace.cloud.network.v1beta.EgressPolicySpec.Rule.RuleOp.
  */
 export const EgressPolicySpec_Rule_RuleOpSchema: GenEnum<EgressPolicySpec_Rule_RuleOp> = /*@__PURE__*/
-  enumDesc(file_proto_namespace_cloud_network_v1beta_egress, 9, 0, 0);
+  enumDesc(file_proto_namespace_cloud_network_v1beta_egress, 11, 0, 0);
 
 /**
  * @generated from message namespace.cloud.network.v1beta.EgressPolicySpec.Matcher
@@ -348,7 +386,7 @@ export type EgressPolicySpec_Matcher = Message<"namespace.cloud.network.v1beta.E
  * Use `create(EgressPolicySpec_MatcherSchema)` to create a new message.
  */
 export const EgressPolicySpec_MatcherSchema: GenMessage<EgressPolicySpec_Matcher> = /*@__PURE__*/
-  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 9, 1);
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 11, 1);
 
 /**
  * @generated from message namespace.cloud.network.v1beta.EgressPolicySpec.AllowOpts
@@ -361,7 +399,7 @@ export type EgressPolicySpec_AllowOpts = Message<"namespace.cloud.network.v1beta
  * Use `create(EgressPolicySpec_AllowOptsSchema)` to create a new message.
  */
 export const EgressPolicySpec_AllowOptsSchema: GenMessage<EgressPolicySpec_AllowOpts> = /*@__PURE__*/
-  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 9, 2);
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 11, 2);
 
 /**
  * @generated from message namespace.cloud.network.v1beta.EgressPolicySpec.ProxyOpts
@@ -378,7 +416,7 @@ export type EgressPolicySpec_ProxyOpts = Message<"namespace.cloud.network.v1beta
  * Use `create(EgressPolicySpec_ProxyOptsSchema)` to create a new message.
  */
 export const EgressPolicySpec_ProxyOptsSchema: GenMessage<EgressPolicySpec_ProxyOpts> = /*@__PURE__*/
-  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 9, 3);
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 11, 3);
 
 /**
  * @generated from message namespace.cloud.network.v1beta.EgressPolicySpec.InjectOpts
@@ -423,7 +461,7 @@ export type EgressPolicySpec_InjectOpts = Message<"namespace.cloud.network.v1bet
  * Use `create(EgressPolicySpec_InjectOptsSchema)` to create a new message.
  */
 export const EgressPolicySpec_InjectOptsSchema: GenMessage<EgressPolicySpec_InjectOpts> = /*@__PURE__*/
-  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 9, 4);
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 11, 4);
 
 /**
  * @generated from message namespace.cloud.network.v1beta.EgressPolicySpec.InjectOpts.FromEndpoint
@@ -445,7 +483,7 @@ export type EgressPolicySpec_InjectOpts_FromEndpoint = Message<"namespace.cloud.
  * Use `create(EgressPolicySpec_InjectOpts_FromEndpointSchema)` to create a new message.
  */
 export const EgressPolicySpec_InjectOpts_FromEndpointSchema: GenMessage<EgressPolicySpec_InjectOpts_FromEndpoint> = /*@__PURE__*/
-  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 9, 4, 0);
+  messageDesc(file_proto_namespace_cloud_network_v1beta_egress, 11, 4, 0);
 
 /**
  * @generated from enum namespace.cloud.network.v1beta.EgressPolicySpec.InjectOpts.ResolutionPolicy
@@ -477,7 +515,7 @@ export enum EgressPolicySpec_InjectOpts_ResolutionPolicy {
  * Describes the enum namespace.cloud.network.v1beta.EgressPolicySpec.InjectOpts.ResolutionPolicy.
  */
 export const EgressPolicySpec_InjectOpts_ResolutionPolicySchema: GenEnum<EgressPolicySpec_InjectOpts_ResolutionPolicy> = /*@__PURE__*/
-  enumDesc(file_proto_namespace_cloud_network_v1beta_egress, 9, 4, 0);
+  enumDesc(file_proto_namespace_cloud_network_v1beta_egress, 11, 4, 0);
 
 /**
  * @generated from enum namespace.cloud.network.v1beta.EgressPolicySpec.Mode
@@ -513,7 +551,7 @@ export enum EgressPolicySpec_Mode {
  * Describes the enum namespace.cloud.network.v1beta.EgressPolicySpec.Mode.
  */
 export const EgressPolicySpec_ModeSchema: GenEnum<EgressPolicySpec_Mode> = /*@__PURE__*/
-  enumDesc(file_proto_namespace_cloud_network_v1beta_egress, 9, 0);
+  enumDesc(file_proto_namespace_cloud_network_v1beta_egress, 11, 0);
 
 /**
  * EgressPolicyService manages workspace-wide egress policies that can be
@@ -573,6 +611,16 @@ export const EgressPolicyService: GenService<{
     methodKind: "unary";
     input: typeof ListEgressPoliciesRequestSchema;
     output: typeof ListEgressPoliciesResponseSchema;
+  },
+  /**
+   * Deletes an egress policy by tag.
+   *
+   * @generated from rpc namespace.cloud.network.v1beta.EgressPolicyService.DeleteEgressPolicy
+   */
+  deleteEgressPolicy: {
+    methodKind: "unary";
+    input: typeof DeleteEgressPolicyRequestSchema;
+    output: typeof DeleteEgressPolicyResponseSchema;
   },
 }> = /*@__PURE__*/
   serviceDesc(file_proto_namespace_cloud_network_v1beta_egress, 0);

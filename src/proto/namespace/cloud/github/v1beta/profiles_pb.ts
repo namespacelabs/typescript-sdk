@@ -534,7 +534,7 @@ export enum NetworkPolicy_EgressPolicy {
    * Only allow egress to domains in egress_domain_allow_list.
    * A minimal set of GitHub- and Namespace-owned domains needed to run GitHub Jobs is
    * always added to the allowlist.
-   * Only supported on Linux runners.
+   * Supported on Linux and macOS runners.
    *
    * @generated from enum value: EGRESS_POLICY_DOMAIN_ALLOW_LIST = 2;
    */

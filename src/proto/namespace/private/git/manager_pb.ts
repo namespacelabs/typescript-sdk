@@ -10,7 +10,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file proto/namespace/private/git/manager.proto.
  */
 export const file_proto_namespace_private_git_manager: GenFile = /*@__PURE__*/
-  fileDesc("Cilwcm90by9uYW1lc3BhY2UvcHJpdmF0ZS9naXQvbWFuYWdlci5wcm90bxIcbmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YSIwChZFbnN1cmVMZnNNaXJyb3JSZXF1ZXN0EhYKDnJlcG9zaXRvcnlfdXJsGAEgASgJIn8KF0Vuc3VyZUxmc01pcnJvclJlc3BvbnNlEg8KB2xmc191cmwYASABKAkSUwoWY3JlZGVudGlhbF9yZXF1aXJlbWVudBgCIAEoDjIzLm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuQ3JlZGVudGlhbFJlcXVpcmVtZW50Ip4CChxFbnN1cmVMZnNNaXJyb3JSZXNwb25zZUNodW5rEkUKBm1pcnJvchgBIAEoCzI1Lm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuRW5zdXJlTGZzTWlycm9yUmVzcG9uc2USUQoGc3RhdHVzGAIgASgOMkEubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5FbnN1cmVMZnNNaXJyb3JSZXNwb25zZUNodW5rLlN0YXR1cyJkCgZTdGF0dXMSEgoOU1RBVFVTX1VOS05PV04QABITCg9TVEFUVVNfQ1JFQVRJTkcQARIfChtTVEFUVVNfV0FJVElOR19GT1JfSU5TVEFOQ0UQAhIQCgxTVEFUVVNfUkVBRFkQAyIhCh9FbnN1cmVHaXRTbmFwc2hvdFNlcnZpY2VSZXF1ZXN0IoMBChpHaXRTbmFwc2hvdFNlcnZpY2VFbmRwb2ludBIQCghkaWFsX3VybBgBIAEoCRJTChZjcmVkZW50aWFsX3JlcXVpcmVtZW50GAIgASgOMjMubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5DcmVkZW50aWFsUmVxdWlyZW1lbnQirgIKIEVuc3VyZUdpdFNuYXBzaG90U2VydmljZVJlc3BvbnNlEkkKB3NlcnZpY2UYASABKAsyOC5uYW1lc3BhY2UucHJpdmF0ZS5naXQudjFiZXRhLkdpdFNuYXBzaG90U2VydmljZUVuZHBvaW50ElUKBnN0YXR1cxgCIAEoDjJFLm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuRW5zdXJlR2l0U25hcHNob3RTZXJ2aWNlUmVzcG9uc2UuU3RhdHVzImgKBlN0YXR1cxIWChJTVEFUVVNfVU5TUEVDSUZJRUQQABITCg9TVEFUVVNfQ1JFQVRJTkcQARIfChtTVEFUVVNfV0FJVElOR19GT1JfSU5TVEFOQ0UQAhIQCgxTVEFUVVNfUkVBRFkQAyp0ChVDcmVkZW50aWFsUmVxdWlyZW1lbnQSJgoiQ1JFREVOVElBTF9SRVFVSVJFTUVOVF9VTlNQRUNJRklFRBAAEjMKL0NSRURFTlRJQUxfUkVRVUlSRU1FTlRfTlNDX0lOR1JFU1NfQkVBUkVSX1RPS0VOEAEyuQIKEUdpdE1hbmFnZXJTZXJ2aWNlEoUBCg9FbnN1cmVMZnNNaXJyb3ISNC5uYW1lc3BhY2UucHJpdmF0ZS5naXQudjFiZXRhLkVuc3VyZUxmc01pcnJvclJlcXVlc3QaOi5uYW1lc3BhY2UucHJpdmF0ZS5naXQudjFiZXRhLkVuc3VyZUxmc01pcnJvclJlc3BvbnNlQ2h1bmswARKbAQoYRW5zdXJlR2l0U25hcHNob3RTZXJ2aWNlEj0ubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5FbnN1cmVHaXRTbmFwc2hvdFNlcnZpY2VSZXF1ZXN0Gj4ubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5FbnN1cmVHaXRTbmFwc2hvdFNlcnZpY2VSZXNwb25zZTABQk1aS25hbWVzcGFjZWxhYnMuZGV2L2ludGVybmFsL3B1YmxpYy9nZW4vcHJvdG8vbmFtZXNwYWNlL3ByaXZhdGUvZ2l0O2dpdHYxYmV0YWIGcHJvdG8z");
+  fileDesc("Cilwcm90by9uYW1lc3BhY2UvcHJpdmF0ZS9naXQvbWFuYWdlci5wcm90bxIcbmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YSIwChZFbnN1cmVMZnNNaXJyb3JSZXF1ZXN0EhYKDnJlcG9zaXRvcnlfdXJsGAEgASgJIn8KF0Vuc3VyZUxmc01pcnJvclJlc3BvbnNlEg8KB2xmc191cmwYASABKAkSUwoWY3JlZGVudGlhbF9yZXF1aXJlbWVudBgCIAEoDjIzLm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuQ3JlZGVudGlhbFJlcXVpcmVtZW50Ip4CChxFbnN1cmVMZnNNaXJyb3JSZXNwb25zZUNodW5rEkUKBm1pcnJvchgBIAEoCzI1Lm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuRW5zdXJlTGZzTWlycm9yUmVzcG9uc2USUQoGc3RhdHVzGAIgASgOMkEubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5FbnN1cmVMZnNNaXJyb3JSZXNwb25zZUNodW5rLlN0YXR1cyJkCgZTdGF0dXMSEgoOU1RBVFVTX1VOS05PV04QABITCg9TVEFUVVNfQ1JFQVRJTkcQARIfChtTVEFUVVNfV0FJVElOR19GT1JfSU5TVEFOQ0UQAhIQCgxTVEFUVVNfUkVBRFkQAyIhCh9FbnN1cmVHaXRTbmFwc2hvdFNlcnZpY2VSZXF1ZXN0IoMBChpHaXRTbmFwc2hvdFNlcnZpY2VFbmRwb2ludBIQCghkaWFsX3VybBgBIAEoCRJTChZjcmVkZW50aWFsX3JlcXVpcmVtZW50GAIgASgOMjMubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5DcmVkZW50aWFsUmVxdWlyZW1lbnQirgIKIEVuc3VyZUdpdFNuYXBzaG90U2VydmljZVJlc3BvbnNlEkkKB3NlcnZpY2UYASABKAsyOC5uYW1lc3BhY2UucHJpdmF0ZS5naXQudjFiZXRhLkdpdFNuYXBzaG90U2VydmljZUVuZHBvaW50ElUKBnN0YXR1cxgCIAEoDjJFLm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuRW5zdXJlR2l0U25hcHNob3RTZXJ2aWNlUmVzcG9uc2UuU3RhdHVzImgKBlN0YXR1cxIWChJTVEFUVVNfVU5TUEVDSUZJRUQQABITCg9TVEFUVVNfQ1JFQVRJTkcQARIfChtTVEFUVVNfV0FJVElOR19GT1JfSU5TVEFOQ0UQAhIQCgxTVEFUVVNfUkVBRFkQAyIxChlHaXRTbmFwc2hvdHNDb25maWd1cmF0aW9uEhQKDHJlcG9zaXRvcmllcxgBIAMoCSLSAQobR2l0U25hcHNob3RSZXBvc2l0b3J5U3RhdHVzEhYKDnJlcG9zaXRvcnlfdXJsGAEgASgJElAKBnN0YXR1cxgCIAEoDjJALm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuR2l0U25hcHNob3RSZXBvc2l0b3J5U3RhdHVzLlN0YXR1cyJJCgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASFAoQU1RBVFVTX1BSRVBBUklORxABEhEKDVNUQVRVU19DQUNIRUQQAiIlCiNHZXRHaXRTbmFwc2hvdHNDb25maWd1cmF0aW9uUmVxdWVzdCLoAQokR2V0R2l0U25hcHNob3RzQ29uZmlndXJhdGlvblJlc3BvbnNlEhgKEG1ldGFkYXRhX3ZlcnNpb24YASABKAMSTgoNY29uZmlndXJhdGlvbhgCIAEoCzI3Lm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuR2l0U25hcHNob3RzQ29uZmlndXJhdGlvbhJWChNyZXBvc2l0b3J5X3N0YXR1c2VzGAMgAygLMjkubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5HaXRTbmFwc2hvdFJlcG9zaXRvcnlTdGF0dXMimAEKJlVwZGF0ZUdpdFNuYXBzaG90c0NvbmZpZ3VyYXRpb25SZXF1ZXN0Eh4KFm1hdGNoX21ldGFkYXRhX3ZlcnNpb24YASABKAMSTgoNY29uZmlndXJhdGlvbhgCIAEoCzI3Lm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuR2l0U25hcHNob3RzQ29uZmlndXJhdGlvbiLrAQonVXBkYXRlR2l0U25hcHNob3RzQ29uZmlndXJhdGlvblJlc3BvbnNlEhgKEG1ldGFkYXRhX3ZlcnNpb24YASABKAMSTgoNY29uZmlndXJhdGlvbhgCIAEoCzI3Lm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuR2l0U25hcHNob3RzQ29uZmlndXJhdGlvbhJWChNyZXBvc2l0b3J5X3N0YXR1c2VzGAMgAygLMjkubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5HaXRTbmFwc2hvdFJlcG9zaXRvcnlTdGF0dXMqdAoVQ3JlZGVudGlhbFJlcXVpcmVtZW50EiYKIkNSRURFTlRJQUxfUkVRVUlSRU1FTlRfVU5TUEVDSUZJRUQQABIzCi9DUkVERU5USUFMX1JFUVVJUkVNRU5UX05TQ19JTkdSRVNTX0JFQVJFUl9UT0tFThABMpIFChFHaXRNYW5hZ2VyU2VydmljZRKFAQoPRW5zdXJlTGZzTWlycm9yEjQubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5FbnN1cmVMZnNNaXJyb3JSZXF1ZXN0GjoubmFtZXNwYWNlLnByaXZhdGUuZ2l0LnYxYmV0YS5FbnN1cmVMZnNNaXJyb3JSZXNwb25zZUNodW5rMAESmwEKGEVuc3VyZUdpdFNuYXBzaG90U2VydmljZRI9Lm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuRW5zdXJlR2l0U25hcHNob3RTZXJ2aWNlUmVxdWVzdBo+Lm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuRW5zdXJlR2l0U25hcHNob3RTZXJ2aWNlUmVzcG9uc2UwARKlAQocR2V0R2l0U25hcHNob3RzQ29uZmlndXJhdGlvbhJBLm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuR2V0R2l0U25hcHNob3RzQ29uZmlndXJhdGlvblJlcXVlc3QaQi5uYW1lc3BhY2UucHJpdmF0ZS5naXQudjFiZXRhLkdldEdpdFNuYXBzaG90c0NvbmZpZ3VyYXRpb25SZXNwb25zZRKuAQofVXBkYXRlR2l0U25hcHNob3RzQ29uZmlndXJhdGlvbhJELm5hbWVzcGFjZS5wcml2YXRlLmdpdC52MWJldGEuVXBkYXRlR2l0U25hcHNob3RzQ29uZmlndXJhdGlvblJlcXVlc3QaRS5uYW1lc3BhY2UucHJpdmF0ZS5naXQudjFiZXRhLlVwZGF0ZUdpdFNuYXBzaG90c0NvbmZpZ3VyYXRpb25SZXNwb25zZUJNWktuYW1lc3BhY2VsYWJzLmRldi9pbnRlcm5hbC9wdWJsaWMvZ2VuL3Byb3RvL25hbWVzcGFjZS9wcml2YXRlL2dpdDtnaXR2MWJldGFiBnByb3RvMw");
 
 /**
  * @generated from message namespace.private.git.v1beta.EnsureLfsMirrorRequest
@@ -200,6 +200,167 @@ export const EnsureGitSnapshotServiceResponse_StatusSchema: GenEnum<EnsureGitSna
   enumDesc(file_proto_namespace_private_git_manager, 5, 0);
 
 /**
+ * @generated from message namespace.private.git.v1beta.GitSnapshotsConfiguration
+ */
+export type GitSnapshotsConfiguration = Message<"namespace.private.git.v1beta.GitSnapshotsConfiguration"> & {
+  /**
+   * Normalized HTTPS repository URLs (for example
+   * https://github.com/acme/repo.git) selected for Git Snapshots.
+   *
+   * @generated from field: repeated string repositories = 1;
+   */
+  repositories: string[];
+};
+
+/**
+ * Describes the message namespace.private.git.v1beta.GitSnapshotsConfiguration.
+ * Use `create(GitSnapshotsConfigurationSchema)` to create a new message.
+ */
+export const GitSnapshotsConfigurationSchema: GenMessage<GitSnapshotsConfiguration> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_private_git_manager, 6);
+
+/**
+ * @generated from message namespace.private.git.v1beta.GitSnapshotRepositoryStatus
+ */
+export type GitSnapshotRepositoryStatus = Message<"namespace.private.git.v1beta.GitSnapshotRepositoryStatus"> & {
+  /**
+   * Normalized HTTPS repository URL matching an entry in configuration.repositories.
+   *
+   * @generated from field: string repository_url = 1;
+   */
+  repositoryUrl: string;
+
+  /**
+   * @generated from field: namespace.private.git.v1beta.GitSnapshotRepositoryStatus.Status status = 2;
+   */
+  status: GitSnapshotRepositoryStatus_Status;
+};
+
+/**
+ * Describes the message namespace.private.git.v1beta.GitSnapshotRepositoryStatus.
+ * Use `create(GitSnapshotRepositoryStatusSchema)` to create a new message.
+ */
+export const GitSnapshotRepositoryStatusSchema: GenMessage<GitSnapshotRepositoryStatus> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_private_git_manager, 7);
+
+/**
+ * @generated from enum namespace.private.git.v1beta.GitSnapshotRepositoryStatus.Status
+ */
+export enum GitSnapshotRepositoryStatus_Status {
+  /**
+   * @generated from enum value: STATUS_UNSPECIFIED = 0;
+   */
+  UNSPECIFIED = 0,
+
+  /**
+   * @generated from enum value: STATUS_PREPARING = 1;
+   */
+  PREPARING = 1,
+
+  /**
+   * @generated from enum value: STATUS_CACHED = 2;
+   */
+  CACHED = 2,
+}
+
+/**
+ * Describes the enum namespace.private.git.v1beta.GitSnapshotRepositoryStatus.Status.
+ */
+export const GitSnapshotRepositoryStatus_StatusSchema: GenEnum<GitSnapshotRepositoryStatus_Status> = /*@__PURE__*/
+  enumDesc(file_proto_namespace_private_git_manager, 7, 0);
+
+/**
+ * @generated from message namespace.private.git.v1beta.GetGitSnapshotsConfigurationRequest
+ */
+export type GetGitSnapshotsConfigurationRequest = Message<"namespace.private.git.v1beta.GetGitSnapshotsConfigurationRequest"> & {
+};
+
+/**
+ * Describes the message namespace.private.git.v1beta.GetGitSnapshotsConfigurationRequest.
+ * Use `create(GetGitSnapshotsConfigurationRequestSchema)` to create a new message.
+ */
+export const GetGitSnapshotsConfigurationRequestSchema: GenMessage<GetGitSnapshotsConfigurationRequest> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_private_git_manager, 8);
+
+/**
+ * @generated from message namespace.private.git.v1beta.GetGitSnapshotsConfigurationResponse
+ */
+export type GetGitSnapshotsConfigurationResponse = Message<"namespace.private.git.v1beta.GetGitSnapshotsConfigurationResponse"> & {
+  /**
+   * @generated from field: int64 metadata_version = 1;
+   */
+  metadataVersion: bigint;
+
+  /**
+   * @generated from field: namespace.private.git.v1beta.GitSnapshotsConfiguration configuration = 2;
+   */
+  configuration?: GitSnapshotsConfiguration;
+
+  /**
+   * @generated from field: repeated namespace.private.git.v1beta.GitSnapshotRepositoryStatus repository_statuses = 3;
+   */
+  repositoryStatuses: GitSnapshotRepositoryStatus[];
+};
+
+/**
+ * Describes the message namespace.private.git.v1beta.GetGitSnapshotsConfigurationResponse.
+ * Use `create(GetGitSnapshotsConfigurationResponseSchema)` to create a new message.
+ */
+export const GetGitSnapshotsConfigurationResponseSchema: GenMessage<GetGitSnapshotsConfigurationResponse> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_private_git_manager, 9);
+
+/**
+ * @generated from message namespace.private.git.v1beta.UpdateGitSnapshotsConfigurationRequest
+ */
+export type UpdateGitSnapshotsConfigurationRequest = Message<"namespace.private.git.v1beta.UpdateGitSnapshotsConfigurationRequest"> & {
+  /**
+   * Required optimistic concurrency token returned by GetGitSnapshotsConfiguration.
+   *
+   * @generated from field: int64 match_metadata_version = 1;
+   */
+  matchMetadataVersion: bigint;
+
+  /**
+   * @generated from field: namespace.private.git.v1beta.GitSnapshotsConfiguration configuration = 2;
+   */
+  configuration?: GitSnapshotsConfiguration;
+};
+
+/**
+ * Describes the message namespace.private.git.v1beta.UpdateGitSnapshotsConfigurationRequest.
+ * Use `create(UpdateGitSnapshotsConfigurationRequestSchema)` to create a new message.
+ */
+export const UpdateGitSnapshotsConfigurationRequestSchema: GenMessage<UpdateGitSnapshotsConfigurationRequest> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_private_git_manager, 10);
+
+/**
+ * @generated from message namespace.private.git.v1beta.UpdateGitSnapshotsConfigurationResponse
+ */
+export type UpdateGitSnapshotsConfigurationResponse = Message<"namespace.private.git.v1beta.UpdateGitSnapshotsConfigurationResponse"> & {
+  /**
+   * @generated from field: int64 metadata_version = 1;
+   */
+  metadataVersion: bigint;
+
+  /**
+   * @generated from field: namespace.private.git.v1beta.GitSnapshotsConfiguration configuration = 2;
+   */
+  configuration?: GitSnapshotsConfiguration;
+
+  /**
+   * @generated from field: repeated namespace.private.git.v1beta.GitSnapshotRepositoryStatus repository_statuses = 3;
+   */
+  repositoryStatuses: GitSnapshotRepositoryStatus[];
+};
+
+/**
+ * Describes the message namespace.private.git.v1beta.UpdateGitSnapshotsConfigurationResponse.
+ * Use `create(UpdateGitSnapshotsConfigurationResponseSchema)` to create a new message.
+ */
+export const UpdateGitSnapshotsConfigurationResponseSchema: GenMessage<UpdateGitSnapshotsConfigurationResponse> = /*@__PURE__*/
+  messageDesc(file_proto_namespace_private_git_manager, 11);
+
+/**
  * @generated from enum namespace.private.git.v1beta.CredentialRequirement
  */
 export enum CredentialRequirement {
@@ -239,6 +400,22 @@ export const GitManagerService: GenService<{
     methodKind: "server_streaming";
     input: typeof EnsureGitSnapshotServiceRequestSchema;
     output: typeof EnsureGitSnapshotServiceResponseSchema;
+  },
+  /**
+   * @generated from rpc namespace.private.git.v1beta.GitManagerService.GetGitSnapshotsConfiguration
+   */
+  getGitSnapshotsConfiguration: {
+    methodKind: "unary";
+    input: typeof GetGitSnapshotsConfigurationRequestSchema;
+    output: typeof GetGitSnapshotsConfigurationResponseSchema;
+  },
+  /**
+   * @generated from rpc namespace.private.git.v1beta.GitManagerService.UpdateGitSnapshotsConfiguration
+   */
+  updateGitSnapshotsConfiguration: {
+    methodKind: "unary";
+    input: typeof UpdateGitSnapshotsConfigurationRequestSchema;
+    output: typeof UpdateGitSnapshotsConfigurationResponseSchema;
   },
 }> = /*@__PURE__*/
   serviceDesc(file_proto_namespace_private_git_manager, 0);
