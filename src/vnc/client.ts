@@ -66,44 +66,7 @@ export interface OpenVncOptions {
  * error.
  */
 export async function openVnc(options: OpenVncOptions): Promise<VncClient> {
-	const url = new URL(options.endpoint.includes("://") ? options.endpoint : `wss://${options.endpoint}`);
-	if (url.protocol !== "ws:" && url.protocol !== "wss:") {
-		throw new Error(`unsupported VNC endpoint protocol ${url.protocol}`);
-	}
-	const timeoutMs = options.timeoutMs ?? defaultConnectTimeoutMs;
-	const websocket = new WebSocket(url, {
-		headers: options.headers,
-		handshakeTimeout: timeoutMs,
-	});
-	const reader = new BufferedReader();
-	websocket.on("message", (data: RawData) => reader.push(rawDataToBuffer(data)));
-	websocket.on("error", (error) => reader.fail(error));
-	websocket.on("close", () => reader.fail(new Error("VNC connection closed")));
-
-	const timer = setTimeout(() => {
-		reader.fail(new VncTimeoutError("timed out performing VNC handshake", timeoutMs));
-		websocket.terminate();
-	}, timeoutMs);
-	const onAbort = () => {
-		reader.fail(abortError(options.signal));
-		websocket.terminate();
-	};
-	options.signal?.addEventListener("abort", onAbort, { once: true });
-	try {
-		if (options.signal?.aborted) throw abortError(options.signal);
-		await opened(websocket);
-		const write = (data: Buffer) => new Promise<void>((resolve, reject) => {
-			websocket.send(data, { binary: true }, (error) => (error ? reject(error) : resolve()));
-		});
-		const { width, height, desktopName } = await handshake(reader, write, options.username, options.password);
-		return new VncClient(websocket, reader, write, width, height, desktopName);
-	} catch (error) {
-		websocket.terminate();
-		throw error;
-	} finally {
-		clearTimeout(timer);
-		options.signal?.removeEventListener("abort", onAbort);
-	}
+	return VncClient.open(options);
 }
 
 /**
@@ -117,7 +80,7 @@ export class VncClient {
 	private queue: Promise<void> = Promise.resolve();
 	private closed = false;
 
-	constructor(
+	private constructor(
 		private readonly websocket: WebSocket,
 		private readonly reader: BufferedReader,
 		private readonly write: (data: Buffer) => Promise<void>,
@@ -125,6 +88,48 @@ export class VncClient {
 		readonly height: number,
 		readonly desktopName: string,
 	) {}
+
+	/** Connect the websocket and complete the RFB handshake. See {@link openVnc}. */
+	static async open(options: OpenVncOptions): Promise<VncClient> {
+		const url = new URL(options.endpoint.includes("://") ? options.endpoint : `wss://${options.endpoint}`);
+		if (url.protocol !== "ws:" && url.protocol !== "wss:") {
+			throw new Error(`unsupported VNC endpoint protocol ${url.protocol}`);
+		}
+		const timeoutMs = options.timeoutMs ?? defaultConnectTimeoutMs;
+		const websocket = new WebSocket(url, {
+			headers: options.headers,
+			handshakeTimeout: timeoutMs,
+		});
+		const reader = new BufferedReader();
+		websocket.on("message", (data: RawData) => reader.push(rawDataToBuffer(data)));
+		websocket.on("error", (error) => reader.fail(error));
+		websocket.on("close", () => reader.fail(new Error("VNC connection closed")));
+
+		const timer = setTimeout(() => {
+			reader.fail(new VncTimeoutError("timed out performing VNC handshake", timeoutMs));
+			websocket.terminate();
+		}, timeoutMs);
+		const onAbort = () => {
+			reader.fail(abortError(options.signal));
+			websocket.terminate();
+		};
+		options.signal?.addEventListener("abort", onAbort, { once: true });
+		try {
+			if (options.signal?.aborted) throw abortError(options.signal);
+			await opened(websocket);
+			const write = (data: Buffer) => new Promise<void>((resolve, reject) => {
+				websocket.send(data, { binary: true }, (error) => (error ? reject(error) : resolve()));
+			});
+			const { width, height, desktopName } = await handshake(reader, write, options.username, options.password);
+			return new VncClient(websocket, reader, write, width, height, desktopName);
+		} catch (error) {
+			websocket.terminate();
+			throw error;
+		} finally {
+			clearTimeout(timer);
+			options.signal?.removeEventListener("abort", onAbort);
+		}
+	}
 
 	close(): void {
 		this.closed = true;
