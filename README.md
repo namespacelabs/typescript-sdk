@@ -468,7 +468,7 @@ The SDK provides high-level client factories for each Namespace Cloud API:
 - **Compute** (`@namespacelabs/sdk/api/compute`) - Instance management, regional
 - **IAM** (`@namespacelabs/sdk/api/iam`) - Tenant and token management, global
 - **Builds** (`@namespacelabs/sdk/api/builds`) - Container image builds, regional
-- **Storage** (`@namespacelabs/sdk/api/storage`) - Artifact storage, regional
+- **Storage** (`@namespacelabs/sdk/api/storage`) - Artifact storage, global
 - **Registry** (`@namespacelabs/sdk/api/registry`) - Container registry, global
 - **Vault** (`@namespacelabs/sdk/api/vault`) - Secrets management, regional
 - **Devboxes** (`@namespacelabs/sdk/devbox`) - Devboxes, blueprints, and images
@@ -525,7 +525,7 @@ The SDK provides transport creation utilities for different API endpoints:
 
 #### Regional Transport
 
-For regional APIs (Compute, Builds, Storage, Vault):
+For regional APIs (Compute, Builds, Vault):
 
 ```typescript
 import { createRegionTransport } from "@namespacelabs/sdk/api";

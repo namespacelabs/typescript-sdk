@@ -866,7 +866,7 @@ async function openWebSocket(websocket: WebSocket, signal: AbortSignal, timeoutM
 		const timer = setTimeout(() => finish(new DevboxTimeoutError("timed out connecting to devbox gateway", timeoutMs)), timeoutMs);
 		const onAbort = () => finish(abortError(signal));
 		const onOpen = () => finish();
-		const onError = () => finish(new Error("failed to connect to devbox gateway"));
+		const onError = (error: Error) => finish(Object.assign(new Error("failed to connect to devbox gateway"), { cause: error }));
 		const onClose = () => finish(new Error("devbox gateway closed while connecting"));
 		const onUnexpectedResponse = (_request: unknown, response: { statusCode: number }) => {
 			finish(new DevboxGatewayError(response.statusCode));
