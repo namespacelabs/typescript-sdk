@@ -15,6 +15,7 @@ import { createVaultClient } from "../src/api/vault/index.js";
 import { createDevboxClient, type Devbox } from "../src/devbox/index.js";
 import * as devboxPublicApi from "../src/devbox/index.js";
 import * as sdkPublicApi from "../src/index.js";
+import type { VncClient } from "../src/vnc/index.js";
 import { createRegionTransport, createGlobalTransport } from "../src/api/clients.js";
 import type { TokenSource } from "../src/auth/types.js";
 import { create } from "@bufbuild/protobuf";
@@ -539,7 +540,15 @@ async function testVncLibrary() {
 		headers: { Authorization: "Bearer token" },
 		timeoutMs: 30_000,
 	});
-	const client: InstanceType<typeof VncClient> = vnc;
+	const client: VncClient = vnc;
+	const directlyOpened: VncClient = await VncClient.open({
+		endpoint: "wss://vnc.example.com",
+		username: "user",
+		password: "secret",
+	});
+	directlyOpened.close();
+	// @ts-expect-error Sessions must be opened without exposing transport internals.
+	new VncClient(undefined!, undefined!, undefined!, 2, 2, "desktop");
 	const screenshot = await client.screenshot({ timeoutMs: 10_000 });
 	const png: Uint8Array = screenshot.png;
 	const dimensions: number = screenshot.width * screenshot.height;
